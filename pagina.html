@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PetShop</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#eef3ff,#dcd8ff);
+color:#333;
+}
+
+header{
+width:90%;
+margin:auto;
+padding:25px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:32px;
+font-weight:bold;
+color:#6558F5;
+}
+
+nav a{
+text-decoration:none;
+margin:15px;
+color:#333;
+font-weight:bold;
+}
+
+.boton{
+background:#6558F5;
+color:white;
+padding:12px 25px;
+border-radius:30px;
+text-decoration:none;
+}
+
+.hero{
+width:90%;
+margin:auto;
+display:grid;
+grid-template-columns:1fr 1fr;
+align-items:center;
+padding:50px 0;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:30px;
+color:#666;
+}
+
+.hero button{
+padding:15px 30px;
+border:none;
+background:#6558F5;
+color:white;
+border-radius:30px;
+cursor:pointer;
+font-size:16px;
+}
+
+.tarjetas{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:20px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:25px;
+box-shadow:0 15px 30px rgba(0,0,0,.1);
+text-align:center;
+}
+
+.card span{
+font-size:60px;
+}
+
+.estadisticas{
+width:90%;
+margin:50px auto;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+}
+
+.info{
+background:white;
+padding:20px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+}
+
+.productos{
+width:90%;
+margin:70px auto;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.producto{
+background:white;
+border-radius:20px;
+padding:30px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.producto button{
+margin-top:15px;
+padding:10px 20px;
+border:none;
+background:#6558F5;
+color:white;
+border-radius:25px;
+cursor:pointer;
+}
+
+footer{
+margin-top:60px;
+background:#222;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🐾 PetShop</div>
+
+<nav>
+<a href="#">Inicio</a>
+<a href="#">Productos</a>
+<a href="#">Servicios</a>
+<a href="#">Adopción</a>
+<a href="#">Contacto</a>
+</nav>
+
+<a href="#" class="boton">Comprar</a>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>Todo para tu mascota en un solo lugar</h1>
+
+<p>
+Alimentos, juguetes, camas, accesorios y productos de higiene para perros, gatos y otras mascotas.
+</p>
+
+<button>Ver Catálogo</button>
+
+</div>
+
+<div class="tarjetas">
+
+<div class="card">
+<span>🐶</span>
+<h2>Perros</h2>
+<p>Alimento, correas y juguetes.</p>
+</div>
+
+<div class="card">
+<span>🐱</span>
+<h2>Gatos</h2>
+<p>Arena, rascadores y comida.</p>
+</div>
+
+<div class="card">
+<span>🐦</span>
+<h2>Aves</h2>
+<p>Jaulas y accesorios.</p>
+</div>
+
+<div class="card">
+<span>🐠</span>
+<h2>Peces</h2>
+<p>Acuarios y decoración.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="estadisticas">
+
+<div class="info">
+<h2>+500</h2>
+<p>Productos</p>
+</div>
+
+<div class="info">
+<h2>+1000</h2>
+<p>Clientes</p>
+</div>
+
+<div class="info">
+<h2>+150</h2>
+<p>Marcas</p>
+</div>
+
+<div class="info">
+<h2>24/7</h2>
+<p>Soporte</p>
+</div>
+
+</section>
+
+<section class="productos">
+
+<div class="producto">
+<h2>🦴 Alimento Premium</h2>
+<p>Nutrición completa para perros.</p>
+<h3>$25.99</h3>
+<button>Comprar</button>
+</div>
+
+<div class="producto">
+<h2>🧸 Juguete Interactivo</h2>
+<p>Ideal para perros y gatos.</p>
+<h3>$12.99</h3>
+<button>Comprar</button>
+</div>
+
+<div class="producto">
+<h2>🛏️ Cama Deluxe</h2>
+<p>Máxima comodidad para tu mascota.</p>
+<h3>$39.99</h3>
+<button>Comprar</button>
+</div>
+
+</section>
+
+<footer>
+
+<h2>🐾 PetShop</h2>
+
+<p>La tienda donde tu mascota encuentra todo lo que necesita.</p>
+
+<p>© 2026 Todos los derechos reservados.</p>
+
+</footer>
+
+</body>
+</html>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
